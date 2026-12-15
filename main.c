@@ -1,16 +1,18 @@
 #include <stdio.h>
 
-int main(void)
-{
-    int input;
-    scanf("%d", &input);
-    if (0 /* TODO: ここに条件式を書く */)
-    {
-        printf("OK");
+int main(void) {
+    int n;
+
+    if (scanf("%d", &n) != 1) {
+        printf("NG\n");
+        return 1;
     }
-    else
-    {
-        printf("NG");
+
+    if (n >= 10 && n < 15 && n != 12) {
+        printf("OK\n");
+    } else {
+        printf("NG\n");
     }
+
     return 0;
 }
